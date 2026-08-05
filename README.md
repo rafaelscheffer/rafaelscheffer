@@ -21,11 +21,27 @@
 ## 💼 Projetos em destaque
 
 ### 🚀 Flow ERP
-ERP moderno desenvolvido em Laravel, focado em arquitetura limpa, integrações e escalabilidade.
+ERP moderno desenvolvido em Laravel + filament, focado em arquitetura limpa, integrações e escalabilidade.
 
 > *Em desenvolvimento.*
 
 ---
+
+### 🔐 API Node.js
+
+API REST para gerenciamento de usuários, desenvolvida em Node.js seguindo boas práticas de arquitetura e código limpo.
+
+**Principais conceitos utilizados:**
+- SOLID
+- Injeção de Dependência (Dependency Injection)
+- Repository Pattern
+- Arquitetura em camadas
+- API REST
+
+🔗 https://github.com/rafaelscheffer/api_node
+
+---
+
 
 ### ⚡ PHP Kafka
 
