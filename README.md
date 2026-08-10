@@ -43,14 +43,6 @@ API REST para gerenciamento de usuários, desenvolvida em Node.js seguindo boas 
 ---
 
 
-### ⚡ PHP Kafka
-
-Exemplos de integração utilizando Apache Kafka em PHP.
-
-🔗 https://github.com/rafaelscheffer/php-kafka
-
----
-
 ### 🧾 NFS-e Nova Prata
 
 Projeto para emissão de Nota Fiscal de Serviço.
