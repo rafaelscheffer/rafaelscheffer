@@ -20,16 +20,29 @@
 
 ## 💼 Projetos em destaque
 
-### 🚀 Flow ERP
-ERP moderno desenvolvido em Laravel + filament, focado em arquitetura limpa, integrações e escalabilidade.
+### 🚀 [Flow ERP](https://github.com/rafaelscheffer/flow-erp)
 
-> *Em desenvolvimento.*
+ERP desenvolvido em **Laravel + Filament**, projetado com foco em arquitetura modular, organização de domínio, escalabilidade e boas práticas de engenharia de software.
+
+**Principais conceitos utilizados:**
+- 🏗️ Arquitetura modular
+- 🎯 Domain-Driven Design (DDD)
+- 🧱 Separação de responsabilidades
+- 🔐 Tipagem estrita
+- 🧩 Princípios SOLID
+- 🧹 Clean Code
+- 📋 Auditoria de dados
+- 🧪 Testes automatizados
+- 🔌 Arquitetura preparada para integrações
+- 🗄️ Persistência e organização de dados
+
+🔗 [Acessar projeto no GitHub](https://github.com/rafaelscheffer/flow-erp)
 
 ---
 
-### 🔐 API Node.js
+### 🔐 [API Node.js](https://github.com/rafaelscheffer/api_node)
 
-API REST para gerenciamento de usuários, desenvolvida em Node.js seguindo boas práticas de arquitetura e código limpo.
+API REST para gerenciamento de usuários, desenvolvida em **Node.js + TypeScript**, seguindo boas práticas de arquitetura e código limpo.
 
 **Principais conceitos utilizados:**
 - SOLID
@@ -38,16 +51,15 @@ API REST para gerenciamento de usuários, desenvolvida em Node.js seguindo boas 
 - Arquitetura em camadas
 - API REST
 
-🔗 https://github.com/rafaelscheffer/api_node
+🔗 [Acessar projeto no GitHub](https://github.com/rafaelscheffer/api_node)
 
 ---
 
-
-### 🧾 NFS-e Nova Prata
+### 🧾 [NFS-e Nova Prata](https://github.com/rafaelscheffer/nfse-novaprata)
 
 Projeto para emissão de Nota Fiscal de Serviço.
 
-🔗 https://github.com/rafaelscheffer/nfse-novaprata
+🔗 [Acessar projeto no GitHub](https://github.com/rafaelscheffer/nfse-novaprata)
 
 ---
 
