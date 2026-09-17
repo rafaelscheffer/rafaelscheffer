@@ -1,6 +1,6 @@
 # Olá, eu sou Rafael Scheffer 👋
 
-**Back-end Developer** especializado em **PHP**, **Laravel**, integrações entre **ERPs**, **Magento**, **APIs REST** e aplicações **SaaS**.
+**Back-end Developer** especializado em **PHP**, **Laravel**, **Node.js**, integrações entre **ERPs**, **Magento**, **APIs REST** e aplicações **SaaS**.
 
 > Desenvolvendo soluções escaláveis para e-commerce, integrações entre sistemas e aplicações SaaS há mais de 10 anos.
 
